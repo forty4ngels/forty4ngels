@@ -7,6 +7,7 @@ Most of my time goes into Seventh Umbral, a currently private fork of [Project M
 ### Projects
 - seventh-umbral: the server (C#, Lua, MySQL).
 - seventh-umbral-manager: a control panel for starting, stopping and watching the servers.
+- calamity-launcher: maintained client for connecting to 1.0 servers.
 
 ### How it's built
 This project is **AI-assisted**. I use Claude to speed up development and to track down bugs I couldn't have found with my own skillset: things like client crashes, packet timing and decades-old engine quirks. I decide what gets built and test every change in game.
