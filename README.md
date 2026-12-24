@@ -4,7 +4,7 @@
 
 I'm working to bring back **FINAL FANTASY XIV** as it was in 1.0 (v1.23b): the 2010 release, before *A Realm Reborn* replaced it.
 
-Most of my time goes into Zodiark, a currently private fork of [Project Meteor](https://bitbucket.org/Ioncannon/project-meteor-server). I fix what's broken, wire up quests and combat, and work out the rest from the client itself. The intention is to have all three major starting zones working, including their fundamental dungeons and the overall open world. NPCs and their dialogue come first, the lore of 1.0 is much more important to me, personally, than any of the other functions.
+Most of my time goes into Zodiark Server, a currently private fork of [Project Meteor](https://bitbucket.org/Ioncannon/project-meteor-server). I fix what's broken, wire up quests and combat, and work out the rest from the client itself. The intention is to have all three major starting zones working, including their fundamental dungeons and the overall open world. NPCs and their dialogue come first, the lore of 1.0 is much more important to me, personally, than any of the other functions.
 
 ### Projects
 - **zodiark-server**: the server (C#, Lua, MySQL).
