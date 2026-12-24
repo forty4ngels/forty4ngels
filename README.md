@@ -8,7 +8,7 @@ Most of my time goes into Seventh Umbral, a currently private fork of [Project M
 
 ### Projects
 - **seventh-umbral**: the server (C#, Lua, MySQL).
-- **seventh-umbral-manager**: a control panel for starting, stopping and watching the servers.
+- **[seventh-umbral-manager](https://github.com/forty4ngels/seventh-umbral-manager)**: a control panel for starting, stopping and watching the servers.
 - **[calamity-launcher](https://github.com/forty4ngels/calamity-launcher)**: maintained client for connecting to 1.0 servers.
 
 ### How it's built
