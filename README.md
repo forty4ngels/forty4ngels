@@ -1,3 +1,5 @@
+<img src="assets/ffxiv-badge.svg" alt="FFXIV" height="28">
+
 ## Before the Fall
 
 I'm working to bring back **FINAL FANTASY XIV** as it was in 1.0 (v1.23b): the 2010 release, before *A Realm Reborn* replaced it.
