@@ -1,6 +1,6 @@
-<img src="assets/ffxiv-badge.svg" alt="FFXIV" height="28">
-
-## Before the Fall
+<h1 align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/before-the-fall-centred-dark.svg"><img src="assets/before-the-fall-centred-light.svg" alt="Before the Fall. Restoring FINAL FANTASY XIV 1.0 (v1.23b)"></picture>
+</h1>
 
 I'm working to bring back **FINAL FANTASY XIV** as it was in 1.0 (v1.23b): the 2010 release, before *A Realm Reborn* replaced it.
 
